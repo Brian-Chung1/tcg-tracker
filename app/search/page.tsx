@@ -128,7 +128,7 @@ export default function SearchPage() {
                   </h2>
 
                   <p className="mt-1 text-sm text-muted-foreground">
-                    {card.set_id} • {card.card_id}
+                    {card.set_id} • {card.card_set_id}
                   </p>
 
                   <p className="text-sm text-muted-foreground">{card.rarity}</p>
