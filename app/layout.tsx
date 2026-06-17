@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { ThemeProvider } from "@/components/providers/theme-provider";
 import { SidebarProvider } from "@/components/ui/sidebar";
 import AppSidebar from "@/components/AppSidebar";
+import Navbar from "@/components/Navbar";
 
 const outfit = Outfit({
   subsets: ["latin"],
@@ -30,7 +31,18 @@ export default function RootLayout({
         >
           <SidebarProvider>
             <AppSidebar />
-            <main className="w-full">{children}</main>
+            <main className="w-full">
+              <div className="min-h-screen xl:flex">
+                <div className={`flex-1`}>
+                  {/* Navbar */}
+                  <Navbar />
+                  {/* Page Content */}
+                  <div className="p-4 md:p-6 mx-auto max-w-(--breakpoint-2xl) ">
+                    {children}
+                  </div>
+                </div>
+              </div>
+            </main>
           </SidebarProvider>
         </ThemeProvider>
       </body>

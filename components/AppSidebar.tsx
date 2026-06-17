@@ -60,12 +60,12 @@ export default function AppSidebar() {
       {/* content */}
       <SidebarContent>
         <SidebarGroup>
-          <SidebarMenu>
+          <SidebarMenu className="justify-center">
             {sidebarItems.map((item) => (
-              <SidebarMenuItem key={item.title}>
+              <SidebarMenuItem key={item.title} className="p-1">
                 <SidebarMenuButton
                   asChild
-                  className="h-14 text-lg font-semibold"
+                  className="h-14 text-lg font-semibold pl-4"
                 >
                   <Link href={item.url}>
                     <item.icon className="h-6 w-6" />

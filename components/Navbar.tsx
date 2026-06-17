@@ -22,8 +22,6 @@ export default function Navbar() {
           <div className="flex items-center gap-2 2xsm:gap-3">
             <ModeToggle />
           </div>
-          {/* <!-- User Area --> */}
-          <button>User Area</button>
         </div>
       </div>
     </header>
