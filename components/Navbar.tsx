@@ -1,6 +1,4 @@
-import Link from "next/link";
-import Image from "next/image";
-import tcgIcon from "@/public/icons/tcg.png";
+import { SidebarTrigger } from "@/components/ui/sidebar";
 import ModeToggle from "@/components/ThemeToggle";
 
 export default function Navbar() {
@@ -9,22 +7,15 @@ export default function Navbar() {
       <div className="flex flex-col items-center justify-between grow lg:flex-row lg:px-6">
         {/* left hand ui */}
         <div className="flex items-center justify-between w-full gap-2 px-3 py-3 border-b border-gray-200 dark:border-gray-800 sm:gap-4 lg:justify-normal lg:border-b-0 lg:px-0 lg:py-4">
-          <div>
-            <Link href="/" className="flex items-center gap-2">
-              <Image
-                className="hidden dark:block"
-                src={tcgIcon}
-                alt="Logo"
-                width={40}
-                height={40}
-                loading="eager"
-              />
-
-              <h1 className="text-2xl font-bold flex items-center">
-                TCG Tracker
-              </h1>
-            </Link>
-          </div>
+          <SidebarTrigger
+            className="h-12
+              w-12
+              rounded-xl
+              border
+            border-slate-800
+            bg-slate-900
+            text-slate-400"
+          />
         </div>
         {/* right hand ui */}
         <div
