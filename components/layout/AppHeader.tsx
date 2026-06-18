@@ -1,7 +1,7 @@
 import { SidebarTrigger } from "@/components/ui/sidebar";
 import ModeToggle from "@/components/ThemeToggle";
 
-export default function Navbar() {
+export default function AppHeader() {
   return (
     <header className="sticky top-0 flex w-full z-60 lg:border-b bg-background">
       <div className="flex flex-col items-center justify-between grow lg:flex-row lg:px-6">

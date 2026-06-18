@@ -3,8 +3,8 @@ import "./globals.css";
 import type { Metadata } from "next";
 import { ThemeProvider } from "@/components/providers/theme-provider";
 import { SidebarProvider } from "@/components/ui/sidebar";
-import AppSidebar from "@/components/AppSidebar";
-import Navbar from "@/components/Navbar";
+import AppSidebar from "@/components/layout/AppSidebar";
+import AppHeader from "@/components/layout/AppHeader";
 
 const outfit = Outfit({
   subsets: ["latin"],
@@ -35,7 +35,7 @@ export default function RootLayout({
               <div className="min-h-screen xl:flex">
                 <div className={`flex-1`}>
                   {/* Navbar */}
-                  <Navbar />
+                  <AppHeader />
                   {/* Page Content */}
                   <div className="p-4 md:p-6 mx-auto max-w-(--breakpoint-2xl) ">
                     {children}
